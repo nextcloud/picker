@@ -5,7 +5,7 @@ OC.L10N.register(
     "Nextcloud support" : "Support der Nextcloud-GmbH",
     "Picker" : "Picker",
     "Pick a file and share it" : "Wähle eine Datei aus und teile diese",
-    "This app provides a page to pick a file, generate a public link and directly browse it.\nIt can be used to integrate Nextcloud in other apps such as a video call software." : "Diese App bietet eine Seite, auf der du eine Datei auswählen, einen öffentlichen Link generieren und direkt durchsuchen kannst. Es kann verwendet werden, um Nextcloud in andere Apps wie eine Videoanrufsoftware zu integrieren.",
+    "This app provides a page to pick a file, generate a public link and directly browse it.\nIt can be used to integrate Nextcloud in other apps such as a video call software." : "Diese App bietet eine Seite, auf der Sie eine Datei auswählen, einen öffentlichen Link generieren und direkt durchsuchen können. Sie kann benutzt werden, um Nextcloud in andere Apps wie z. B. eine Videoanrufsoftware zu integrieren.",
     "Would you like to log in?" : "Möchtest du dich anmelden?",
     "Public link" : "Öffentlicher Link",
     "View the file as a user" : "Datei als Benutzer ansehen",
