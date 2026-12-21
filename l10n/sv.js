@@ -21,7 +21,7 @@ OC.L10N.register(
     "Copy Editable public link" : "Kopiera offentlig länk med redigeringsbehörighet",
     "Copy Internal link" : "Kopiera intern länk",
     "Do you want to choose another file?" : "Vill du välja en annan fil?",
-    "Choose another file?" : "Välj en annan fil?",
+    "Choose another file?" : "Vill du välja en annan fil?",
     "Yes" : "Ja",
     "No" : "Nej"
 },
