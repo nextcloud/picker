@@ -14,7 +14,7 @@ OC.L10N.register(
     "Picker link" : "挑選程式連結",
     "Error while creating the shared access" : "建立分享存取時發生錯誤",
     "Choose a file and start collaborating" : "選擇檔案並開始協作",
-    "View only" : "僅檢視",
+    "View only" : "僅供檢視",
     "Edit" : "編輯",
     "Choose a file you want to copy a link from" : "選擇要複製連結的檔案",
     "Copy Read Only public link" : "複製唯讀公開連結",
